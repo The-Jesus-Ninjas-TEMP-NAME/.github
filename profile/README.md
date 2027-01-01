@@ -18,5 +18,5 @@ Resources in these sources are not necessarily endorsed by Jesus Ninjas or (INSE
 
 - [Zurriel599](https://walkbysight-walkbysight599.flowershow.me/)
   - Zurriel has many writings on Textual Criticism, Historical Christianity and its application to the Modern world, and deep insights on Manuscript traditions and why that matters.
-- [Column01/Colin](https://knightcat-blog.pages.dev/blog/):
+- [Column01/Colin](https://knightcat-blog.pages.dev/blog/)
   - Colin's Blog specializes in Exegetical-Cross Referenced breakdowns of Scripture. Ever want to know what the Author of Hebrews really meant? There's an entire series on the Book there that covers it.
