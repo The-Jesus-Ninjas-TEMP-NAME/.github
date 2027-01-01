@@ -14,7 +14,7 @@ The Jesus Ninjas are a fellowship of Christ-centred believers who wanted a commu
 
 ## Writings by Our Faith Team Members
 
-Resources in these sources are not necessarily endorsed by Jesus Ninjas or <INSERT ORGANIZATION NAME HERE>; nevertheless, we saw fit to offer a link on this page for those who would like to explore
+Resources in these sources are not necessarily endorsed by Jesus Ninjas or (INSERT ORGANIZATION NAME HERE); nevertheless, we saw fit to offer a link on this page for those who would like to explore
 
 - [Zurriel599](https://walkbysight-walkbysight599.flowershow.me/)
   - Zurriel has many writings on Textual Criticism, Historical Christianity and its application to the Modern world, and deep insights on Manuscript traditions and why that matters.
