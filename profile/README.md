@@ -2,7 +2,13 @@
 
 Below is a list of resources collected by our network of servers to help aid in the evangelism and growth of the Online Body of Christ. Some are external sources, collected or created by members to serve you and those whom you reach online. We aim to provide resources to aid in the study of Scripture and in spreading the Gospel across the internet and throughout the world.
 
-#### ‭‭Matthew‬ ‭20‬:‭25‬-‭28 NKJV
+## [Read our Statement of Faith](../README.md)
+
+Click the heading above to read our Statement of Faith. 
+
+### **In order to contribute to any repository in the Organization, you must agree to all principles there.**
+
+## ‭‭Matthew‬ ‭20‬:‭25‬-‭28 NKJV
 > 
 > 25 But Jesus called them to Himself and said, “You know that the rulers of the Gentiles lord it over them, and those who are great exercise authority over them. 26 Yet it shall not be so among you; but whoever desires to become great among you, let him be your servant. 27 And whoever desires to be first among you, let him be your slave— 28 just as the Son of Man did not come to be served, but to serve, and to give His life a ransom for many.”
 
